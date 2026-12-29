@@ -1,0 +1,7 @@
+**/keys.txt
+**/.env
+**/.venv/
+**/.privado/
+**/compose.override.yaml
+**/*.snap
+**/__pycache__/
