@@ -1,0 +1,15 @@
+{
+  "data": {
+    "data": {
+      "ambiente": "lab",
+      "api_key": "chave-faturamento-v2"
+    },
+    "metadata": {
+      "created_time": "2026-12-28T19:07:47.245909941Z",
+      "custom_metadata": null,
+      "deletion_time": "",
+      "destroyed": false,
+      "version": 2
+    }
+  }
+}

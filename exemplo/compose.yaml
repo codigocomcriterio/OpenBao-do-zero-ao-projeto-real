@@ -1,0 +1,13 @@
+# Laboratório do episódio 02: OpenBao em modo de desenvolvimento.
+# Use apenas valores fictícios. O conteúdo vive na memória e some ao reiniciar.
+services:
+  openbao:
+    image: ghcr.io/openbao/openbao:2.7.4
+    container_name: openbao-lab
+    ports:
+      - "127.0.0.1:8200:8200"
+    environment:
+      BAO_DEV_LISTEN_ADDRESS: 0.0.0.0:8200
+      BAO_DEV_ROOT_TOKEN_ID: lab-root
+      BAO_ADDR: http://127.0.0.1:8200
+    command: ["server", "-dev"]
