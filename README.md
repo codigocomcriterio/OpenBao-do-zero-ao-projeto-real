@@ -9,7 +9,7 @@ Este episódio apresenta os conceitos que aparecem nos primeiros laboratórios d
 | Arquivo | O que mostra |
 | --- | --- |
 | [`exemplo/faturamento.py`](exemplo/faturamento.py) | O problema: a chave de pagamentos escrita no código. |
-| [`exemplo/faturamento_openbao.py`](exemplo/faturamento_openbao.py) | A alternativa: o programa guarda endereço e token e busca `api_key` no OpenBao. |
+| [`exemplo/faturamento_openbao.py`](exemplo/faturamento_openbao.py) | A alternativa: o programa lê endereço e token das variáveis de ambiente e busca `api_key` no OpenBao. |
 | [`exemplo/faturamento-leitura.hcl`](exemplo/faturamento-leitura.hcl) | A policy que permite apenas `read` em `secret/data/faturamento`. |
 
 Os valores desses arquivos são fictícios. No laboratório do vídeo, o token de aplicação é criado com apenas a leitura de `faturamento`; por isso a leitura de `suporte` é negada e, depois de revogado, o token deixa de acessar o OpenBao.
@@ -24,10 +24,10 @@ O OpenBao guarda o segredo em um lugar separado e controla quem pode consultá-l
 
 | Pergunta | Conceito | Exemplo |
 | --- | --- | --- |
-| Quem está pedindo? | Autenticação | O programa usa o método AppRole para fazer login. |
+| Quem está pedindo? | Autenticação | Neste laboratório, um token de aplicação já criado identifica quem faz o pedido. |
 | O que essa identidade pode fazer? | Autorização | Uma policy permite ler `faturamento`, mas nega `suporte`. |
 
-Depois do login, o programa recebe um **token**, que apresenta nos próximos pedidos. Fazer login com sucesso não garante acesso a todos os documentos: a policy ainda pode negar a operação.
+No laboratório, o programa apresenta o **token** já criado nos pedidos ao OpenBao. Entrar na interface com esse token não garante acesso a todos os documentos: a policy ainda pode negar a operação.
 
 ## O que é um segredo no KV v2?
 
