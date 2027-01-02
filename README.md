@@ -9,6 +9,7 @@ Cada aula fica em uma branch isolada, com o próprio README e apenas os arquivos
 | 01 | `aula-01` | Para que serve o OpenBao? | `faturamento.py`, `faturamento_openbao.py`, `faturamento-leitura.hcl` |
 | 02 | `aula-02` | O que acontece com o segredo ao reiniciar? | `compose.yaml`, `resposta.json` |
 | 03 | `aula-03` | O contêiner subiu. Por que o OpenBao está selado? | `compose.yaml`, `openbao.hcl` |
+| 04 | [`aula-04`](https://github.com/codigocomcriterio/OpenBao-do-zero-ao-projeto-real/tree/aula-04) | O segredo sobrevive a outro contêiner? | `compose.yaml`, `openbao.hcl` |
 
 As próximas branches serão criadas conforme os episódios seguintes forem produzidos.
 
