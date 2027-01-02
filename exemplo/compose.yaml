@@ -1,0 +1,16 @@
+name: openbao-persistente
+
+services:
+  openbao:
+    image: ghcr.io/openbao/openbao:2.7.4
+    command: ["bao", "server", "-config=/openbao/config/openbao.hcl"]
+    environment:
+      BAO_ADDR: http://127.0.0.1:8200
+    ports:
+      - "127.0.0.1:8200:8200"
+    volumes:
+      - ./openbao.hcl:/openbao/config/openbao.hcl:ro
+      - dados-openbao:/openbao/file
+
+volumes:
+  dados-openbao:
